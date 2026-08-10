@@ -1,0 +1,37 @@
+{
+  "total_selected": 6,
+  "images": 4,
+  "videos": 2,
+  "media": [
+    {
+      "filename": "img1.png",
+      "type": "image",
+      "quality_score": 78
+    },
+    {
+      "filename": "img4.png",
+      "type": "image",
+      "quality_score": 78
+    },
+    {
+      "filename": "video1.mp4",
+      "type": "video",
+      "quality_score": 78
+    },
+    {
+      "filename": "video2.mp4",
+      "type": "video",
+      "quality_score": 78
+    },
+    {
+      "filename": "img2.png",
+      "type": "image",
+      "quality_score": 68
+    },
+    {
+      "filename": "img3.png",
+      "type": "image",
+      "quality_score": 61
+    }
+  ]
+}
