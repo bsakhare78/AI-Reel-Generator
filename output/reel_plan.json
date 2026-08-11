@@ -7,8 +7,8 @@
   },
   "summary": {
     "total_scenes": 44,
-    "images_used": 25,
-    "videos_used": 19
+    "images_used": 24,
+    "videos_used": 20
   },
   "timeline": [
     {
@@ -22,7 +22,7 @@
       "energy_level": "low",
       "beat_strength": 0.866,
       "scene_type": "highlight",
-      "selection_score": 89.91,
+      "selection_score": 83.99,
       "transition": "crossfade",
       "motion": "slow_zoom_in",
       "reason": [
@@ -45,7 +45,7 @@
       "energy_level": "high",
       "beat_strength": 0.243,
       "scene_type": "energetic",
-      "selection_score": 83.38,
+      "selection_score": 78.68,
       "transition": "hard_cut",
       "motion": "none",
       "reason": [
@@ -67,14 +67,15 @@
       "energy_level": "medium",
       "beat_strength": 0.259,
       "scene_type": "normal",
-      "selection_score": 84.51,
+      "selection_score": 81.64,
       "transition": "crossfade",
       "motion": "none",
       "reason": [
         "brightness_match",
         "medium_energy",
         "motion_match",
-        "variety"
+        "variety",
+        "visual_energy_match"
       ]
     },
     {
@@ -88,7 +89,7 @@
       "energy_level": "high",
       "beat_strength": 0.33,
       "scene_type": "energetic",
-      "selection_score": 75.83,
+      "selection_score": 72.16,
       "transition": "hard_cut",
       "motion": "none",
       "reason": [
@@ -108,7 +109,7 @@
       "energy_level": "high",
       "beat_strength": 0.5,
       "scene_type": "energetic",
-      "selection_score": 73.29,
+      "selection_score": 70.03,
       "transition": "hard_cut",
       "motion": "none",
       "reason": [
@@ -128,14 +129,15 @@
       "energy_level": "medium",
       "beat_strength": 0.282,
       "scene_type": "normal",
-      "selection_score": 85.17,
+      "selection_score": 82.06,
       "transition": "crossfade",
       "motion": "none",
       "reason": [
         "brightness_match",
         "medium_energy",
         "motion_match",
-        "variety"
+        "variety",
+        "visual_energy_match"
       ]
     },
     {
@@ -149,7 +151,7 @@
       "energy_level": "low",
       "beat_strength": 0.346,
       "scene_type": "emotional",
-      "selection_score": 85.04,
+      "selection_score": 79.89,
       "transition": "fade",
       "motion": "slow_zoom_in",
       "reason": [
@@ -170,14 +172,15 @@
       "energy_level": "medium",
       "beat_strength": 0.326,
       "scene_type": "normal",
-      "selection_score": 85.91,
+      "selection_score": 82.66,
       "transition": "crossfade",
       "motion": "none",
       "reason": [
         "brightness_match",
         "medium_energy",
         "motion_match",
-        "variety"
+        "variety",
+        "visual_energy_match"
       ]
     },
     {
@@ -191,7 +194,7 @@
       "energy_level": "very_high",
       "beat_strength": 0.473,
       "scene_type": "energetic",
-      "selection_score": 70.27,
+      "selection_score": 67.53,
       "transition": "hard_cut",
       "motion": "none",
       "reason": [
@@ -211,7 +214,7 @@
       "energy_level": "low",
       "beat_strength": 0.427,
       "scene_type": "calm",
-      "selection_score": 85.91,
+      "selection_score": 80.59,
       "transition": "crossfade",
       "motion": "slow_zoom_out",
       "reason": [
@@ -231,13 +234,14 @@
       "energy_level": "medium",
       "beat_strength": 0.256,
       "scene_type": "normal",
-      "selection_score": 83.17,
+      "selection_score": 80.36,
       "transition": "hard_cut",
       "motion": "none",
       "reason": [
         "brightness_match",
         "medium_energy",
-        "motion_match"
+        "motion_match",
+        "visual_energy_match"
       ]
     },
     {
@@ -251,7 +255,7 @@
       "energy_level": "high",
       "beat_strength": 0.492,
       "scene_type": "energetic",
-      "selection_score": 78.9,
+      "selection_score": 74.9,
       "transition": "hard_cut",
       "motion": "none",
       "reason": [
@@ -271,7 +275,7 @@
       "energy_level": "medium",
       "beat_strength": 0.227,
       "scene_type": "normal",
-      "selection_score": 78.95,
+      "selection_score": 74.66,
       "transition": "crossfade",
       "motion": "slow_zoom_in",
       "reason": [
@@ -290,7 +294,7 @@
       "energy_level": "medium",
       "beat_strength": 0.396,
       "scene_type": "normal",
-      "selection_score": 76.72,
+      "selection_score": 72.78,
       "transition": "hard_cut",
       "motion": "slow_zoom_out",
       "reason": [
@@ -309,7 +313,7 @@
       "energy_level": "low",
       "beat_strength": 0.488,
       "scene_type": "emotional",
-      "selection_score": 83.77,
+      "selection_score": 78.74,
       "transition": "crossfade",
       "motion": "slow_zoom_in",
       "reason": [
@@ -330,7 +334,7 @@
       "energy_level": "low",
       "beat_strength": 0.186,
       "scene_type": "calm",
-      "selection_score": 83.04,
+      "selection_score": 78.19,
       "transition": "fade",
       "motion": "slow_zoom_out",
       "reason": [
@@ -351,13 +355,14 @@
       "energy_level": "medium",
       "beat_strength": 0.041,
       "scene_type": "normal",
-      "selection_score": 78.51,
+      "selection_score": 76.54,
       "transition": "crossfade",
       "motion": "none",
       "reason": [
         "brightness_match",
         "medium_energy",
-        "motion_match"
+        "motion_match",
+        "visual_energy_match"
       ]
     },
     {
@@ -371,13 +376,14 @@
       "energy_level": "medium",
       "beat_strength": 0.0,
       "scene_type": "normal",
-      "selection_score": 77.86,
+      "selection_score": 76.02,
       "transition": "hard_cut",
       "motion": "none",
       "reason": [
         "brightness_match",
         "medium_energy",
-        "motion_match"
+        "motion_match",
+        "visual_energy_match"
       ]
     },
     {
@@ -391,7 +397,7 @@
       "energy_level": "medium",
       "beat_strength": 0.18,
       "scene_type": "highlight",
-      "selection_score": 76.95,
+      "selection_score": 72.96,
       "transition": "crossfade",
       "motion": "slow_zoom_in",
       "reason": [
@@ -411,7 +417,7 @@
       "energy_level": "low",
       "beat_strength": 0.657,
       "scene_type": "calm",
-      "selection_score": 81.91,
+      "selection_score": 77.19,
       "transition": "fade",
       "motion": "slow_zoom_out",
       "reason": [
@@ -431,13 +437,14 @@
       "energy_level": "medium",
       "beat_strength": 0.648,
       "scene_type": "normal",
-      "selection_score": 76.51,
+      "selection_score": 74.84,
       "transition": "crossfade",
       "motion": "none",
       "reason": [
         "brightness_match",
         "medium_energy",
-        "motion_match"
+        "motion_match",
+        "visual_energy_match"
       ]
     },
     {
@@ -451,14 +458,15 @@
       "energy_level": "medium",
       "beat_strength": 0.772,
       "scene_type": "normal",
-      "selection_score": 75.86,
+      "selection_score": 74.32,
       "transition": "hard_cut",
       "motion": "none",
       "reason": [
         "brightness_match",
         "medium_energy",
         "motion_match",
-        "strong_beat"
+        "strong_beat",
+        "visual_energy_match"
       ]
     },
     {
@@ -472,7 +480,7 @@
       "energy_level": "medium",
       "beat_strength": 0.421,
       "scene_type": "normal",
-      "selection_score": 74.95,
+      "selection_score": 71.26,
       "transition": "crossfade",
       "motion": "slow_zoom_out",
       "reason": [
@@ -491,7 +499,7 @@
       "energy_level": "high",
       "beat_strength": 0.505,
       "scene_type": "energetic",
-      "selection_score": 66.59,
+      "selection_score": 64.33,
       "transition": "hard_cut",
       "motion": "none",
       "reason": [
@@ -511,7 +519,7 @@
       "energy_level": "low",
       "beat_strength": 0.569,
       "scene_type": "emotional",
-      "selection_score": 81.04,
+      "selection_score": 76.49,
       "transition": "crossfade",
       "motion": "slow_zoom_in",
       "reason": [
@@ -531,13 +539,14 @@
       "energy_level": "medium",
       "beat_strength": 0.32,
       "scene_type": "normal",
-      "selection_score": 77.91,
+      "selection_score": 75.86,
       "transition": "hard_cut",
       "motion": "none",
       "reason": [
         "brightness_match",
         "medium_energy",
-        "motion_match"
+        "motion_match",
+        "visual_energy_match"
       ]
     },
     {
@@ -551,7 +560,7 @@
       "energy_level": "low",
       "beat_strength": 0.475,
       "scene_type": "highlight",
-      "selection_score": 79.91,
+      "selection_score": 75.49,
       "transition": "crossfade",
       "motion": "slow_zoom_in",
       "reason": [
@@ -572,7 +581,7 @@
       "energy_level": "low",
       "beat_strength": 0.3,
       "scene_type": "calm",
-      "selection_score": 79.77,
+      "selection_score": 75.34,
       "transition": "fade",
       "motion": "slow_zoom_out",
       "reason": [
@@ -592,14 +601,15 @@
       "energy_level": "medium",
       "beat_strength": 0.901,
       "scene_type": "normal",
-      "selection_score": 77.17,
+      "selection_score": 75.26,
       "transition": "crossfade",
       "motion": "none",
       "reason": [
         "brightness_match",
         "medium_energy",
         "motion_match",
-        "strong_beat"
+        "strong_beat",
+        "visual_energy_match"
       ]
     },
     {
@@ -613,7 +623,7 @@
       "energy_level": "low",
       "beat_strength": 0.53,
       "scene_type": "calm",
-      "selection_score": 79.37,
+      "selection_score": 75.06,
       "transition": "fade",
       "motion": "slow_zoom_out",
       "reason": [
@@ -633,7 +643,7 @@
       "energy_level": "high",
       "beat_strength": 0.603,
       "scene_type": "energetic",
-      "selection_score": 70.9,
+      "selection_score": 68.1,
       "transition": "hard_cut",
       "motion": "none",
       "reason": [
@@ -647,21 +657,18 @@
       "start": 78.243,
       "end": 79.993,
       "duration": 1.75,
-      "media": "video2.mp4",
-      "media_type": "video",
+      "media": "img2.png",
+      "media_type": "image",
       "music_energy": 0.596,
       "energy_level": "high",
       "beat_strength": 0.175,
       "scene_type": "energetic",
-      "selection_score": 66.42,
+      "selection_score": 62.09,
       "transition": "hard_cut",
       "motion": "none",
       "reason": [
-        "brightness_match",
         "high_energy",
-        "motion_match",
-        "recently_used_penalty",
-        "video_match"
+        "variety"
       ]
     },
     {
@@ -669,18 +676,20 @@
       "start": 79.993,
       "end": 81.993,
       "duration": 2.0,
-      "media": "img2.png",
-      "media_type": "image",
+      "media": "video2.mp4",
+      "media_type": "video",
       "music_energy": 0.434,
       "energy_level": "medium",
       "beat_strength": 0.418,
       "scene_type": "normal",
-      "selection_score": 71.29,
+      "selection_score": 70.92,
       "transition": "crossfade",
       "motion": "none",
       "reason": [
         "brightness_match",
-        "medium_energy"
+        "medium_energy",
+        "motion_match",
+        "visual_energy_match"
       ]
     },
     {
@@ -694,7 +703,7 @@
       "energy_level": "very_high",
       "beat_strength": 0.025,
       "scene_type": "energetic",
-      "selection_score": 64.52,
+      "selection_score": 62.83,
       "transition": "hard_cut",
       "motion": "none",
       "reason": [
@@ -715,7 +724,7 @@
       "energy_level": "low",
       "beat_strength": 0.405,
       "scene_type": "emotional",
-      "selection_score": 77.91,
+      "selection_score": 73.79,
       "transition": "crossfade",
       "motion": "slow_zoom_in",
       "reason": [
@@ -735,13 +744,14 @@
       "energy_level": "high",
       "beat_strength": 0.57,
       "scene_type": "energetic",
-      "selection_score": 71.38,
+      "selection_score": 64.27,
       "transition": "hard_cut",
       "motion": "none",
       "reason": [
         "brightness_match",
         "high_energy",
         "motion_match",
+        "recently_used_penalty",
         "video_match"
       ]
     },
@@ -756,7 +766,7 @@
       "energy_level": "high",
       "beat_strength": 0.433,
       "scene_type": "energetic",
-      "selection_score": 65.94,
+      "selection_score": 63.89,
       "transition": "hard_cut",
       "motion": "none",
       "reason": [
@@ -771,18 +781,21 @@
       "start": 90.492,
       "end": 93.669,
       "duration": 3.177,
-      "media": "img1.png",
-      "media_type": "image",
+      "media": "video2.mp4",
+      "media_type": "video",
       "music_energy": 0.534,
       "energy_level": "medium",
       "beat_strength": 0.594,
       "scene_type": "normal",
-      "selection_score": 70.95,
+      "selection_score": 68.26,
       "transition": "crossfade",
-      "motion": "slow_zoom_out",
+      "motion": "none",
       "reason": [
         "brightness_match",
-        "medium_energy"
+        "medium_energy",
+        "motion_match",
+        "recently_used_penalty",
+        "visual_energy_match"
       ]
     },
     {
@@ -796,7 +809,7 @@
       "energy_level": "low",
       "beat_strength": 0.575,
       "scene_type": "emotional",
-      "selection_score": 77.91,
+      "selection_score": 73.79,
       "transition": "fade",
       "motion": "slow_zoom_in",
       "reason": [
@@ -810,19 +823,18 @@
       "start": 96.741,
       "end": 98.685,
       "duration": 1.944,
-      "media": "video2.mp4",
-      "media_type": "video",
+      "media": "img1.png",
+      "media_type": "image",
       "music_energy": 0.492,
       "energy_level": "medium",
       "beat_strength": 0.446,
       "scene_type": "normal",
-      "selection_score": 71.86,
+      "selection_score": 67.86,
       "transition": "crossfade",
-      "motion": "none",
+      "motion": "slow_zoom_in",
       "reason": [
         "brightness_match",
-        "medium_energy",
-        "motion_match"
+        "medium_energy"
       ]
     },
     {
@@ -836,7 +848,7 @@
       "energy_level": "high",
       "beat_strength": 0.283,
       "scene_type": "energetic",
-      "selection_score": 70.9,
+      "selection_score": 68.1,
       "transition": "hard_cut",
       "motion": "none",
       "reason": [
@@ -850,19 +862,20 @@
       "start": 100.491,
       "end": 102.241,
       "duration": 1.75,
-      "media": "img1.png",
-      "media_type": "image",
+      "media": "video2.mp4",
+      "media_type": "video",
       "music_energy": 0.645,
       "energy_level": "high",
       "beat_strength": 0.121,
       "scene_type": "energetic",
-      "selection_score": 63.83,
+      "selection_score": 68.48,
       "transition": "hard_cut",
       "motion": "none",
       "reason": [
         "brightness_match",
         "high_energy",
-        "variety"
+        "motion_match",
+        "video_match"
       ]
     },
     {
@@ -876,12 +889,13 @@
       "energy_level": "medium",
       "beat_strength": 0.515,
       "scene_type": "normal",
-      "selection_score": 70.72,
+      "selection_score": 67.68,
       "transition": "crossfade",
       "motion": "slow_zoom_in",
       "reason": [
         "brightness_match",
-        "medium_energy"
+        "medium_energy",
+        "variety"
       ]
     },
     {
@@ -895,7 +909,7 @@
       "energy_level": "low",
       "beat_strength": 0.527,
       "scene_type": "calm",
-      "selection_score": 77.77,
+      "selection_score": 73.64,
       "transition": "fade",
       "motion": "slow_zoom_out",
       "reason": [

@@ -1,0 +1,570 @@
+{
+  "project": "AI-Reel-Generator",
+  "version": "1.0",
+  "video_count": 2,
+  "videos": [
+    {
+      "file": "video1.mp4",
+      "type": "video",
+      "duration": 15.042,
+      "fps": 24.0,
+      "width": 1280,
+      "height": 720,
+      "scene_changes": [],
+      "scene_change_count": 0,
+      "segment_count": 8,
+      "segments": [
+        {
+          "segment_index": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "duration": 2.0,
+          "brightness": 0.465,
+          "sharpness": 1.0,
+          "sharpness_raw": 2218.82,
+          "motion_score": 0.063,
+          "max_motion": 0.081,
+          "motion_class": "LOW",
+          "stability": 0.874,
+          "faces": 0.0,
+          "energy": "LOW",
+          "role": "DETAIL",
+          "quality_score": 95.27,
+          "highlight_score": 58.95,
+          "reasons": [
+            "sharp",
+            "stable",
+            "good_brightness",
+            "detail_shot"
+          ]
+        },
+        {
+          "segment_index": 2,
+          "start": 2.0,
+          "end": 4.0,
+          "duration": 2.0,
+          "brightness": 0.461,
+          "sharpness": 1.0,
+          "sharpness_raw": 2657.26,
+          "motion_score": 0.057,
+          "max_motion": 0.088,
+          "motion_class": "LOW",
+          "stability": 0.885,
+          "faces": 0.0,
+          "energy": "LOW",
+          "role": "DETAIL",
+          "quality_score": 95.37,
+          "highlight_score": 58.82,
+          "reasons": [
+            "sharp",
+            "stable",
+            "good_brightness",
+            "detail_shot"
+          ]
+        },
+        {
+          "segment_index": 3,
+          "start": 4.0,
+          "end": 6.0,
+          "duration": 2.0,
+          "brightness": 0.466,
+          "sharpness": 1.0,
+          "sharpness_raw": 1965.41,
+          "motion_score": 0.091,
+          "max_motion": 0.136,
+          "motion_class": "MEDIUM",
+          "stability": 0.818,
+          "faces": 0.0,
+          "energy": "LOW",
+          "role": "DETAIL",
+          "quality_score": 93.91,
+          "highlight_score": 58.97,
+          "reasons": [
+            "sharp",
+            "stable",
+            "good_brightness",
+            "detail_shot"
+          ]
+        },
+        {
+          "segment_index": 4,
+          "start": 6.0,
+          "end": 8.0,
+          "duration": 2.0,
+          "brightness": 0.46,
+          "sharpness": 0.929,
+          "sharpness_raw": 895.19,
+          "motion_score": 0.127,
+          "max_motion": 0.153,
+          "motion_class": "MEDIUM",
+          "stability": 0.746,
+          "faces": 0.0,
+          "energy": "MEDIUM",
+          "role": "GENERAL",
+          "quality_score": 88.67,
+          "highlight_score": 57.02,
+          "reasons": [
+            "sharp",
+            "stable",
+            "good_brightness"
+          ]
+        },
+        {
+          "segment_index": 5,
+          "start": 8.0,
+          "end": 10.0,
+          "duration": 2.0,
+          "brightness": 0.448,
+          "sharpness": 0.961,
+          "sharpness_raw": 1126.01,
+          "motion_score": 0.065,
+          "max_motion": 0.221,
+          "motion_class": "LOW",
+          "stability": 0.869,
+          "faces": 0.0,
+          "energy": "LOW",
+          "role": "DETAIL",
+          "quality_score": 92.61,
+          "highlight_score": 57.45,
+          "reasons": [
+            "sharp",
+            "stable",
+            "good_brightness",
+            "detail_shot"
+          ]
+        },
+        {
+          "segment_index": 6,
+          "start": 10.0,
+          "end": 12.0,
+          "duration": 2.0,
+          "brightness": 0.438,
+          "sharpness": 1.0,
+          "sharpness_raw": 1931.18,
+          "motion_score": 0.075,
+          "max_motion": 0.102,
+          "motion_class": "LOW",
+          "stability": 0.849,
+          "faces": 0.0,
+          "energy": "LOW",
+          "role": "DETAIL",
+          "quality_score": 93.42,
+          "highlight_score": 58.13,
+          "reasons": [
+            "sharp",
+            "stable",
+            "good_brightness",
+            "detail_shot"
+          ]
+        },
+        {
+          "segment_index": 7,
+          "start": 12.0,
+          "end": 14.0,
+          "duration": 2.0,
+          "brightness": 0.446,
+          "sharpness": 1.0,
+          "sharpness_raw": 3106.3,
+          "motion_score": 0.052,
+          "max_motion": 0.085,
+          "motion_class": "LOW",
+          "stability": 0.896,
+          "faces": 0.0,
+          "energy": "LOW",
+          "role": "DETAIL",
+          "quality_score": 94.99,
+          "highlight_score": 58.39,
+          "reasons": [
+            "sharp",
+            "stable",
+            "good_brightness",
+            "detail_shot"
+          ]
+        },
+        {
+          "segment_index": 8,
+          "start": 14.0,
+          "end": 15.042,
+          "duration": 1.042,
+          "brightness": 0.451,
+          "sharpness": 1.0,
+          "sharpness_raw": 3535.15,
+          "motion_score": 0.014,
+          "max_motion": 0.043,
+          "motion_class": "LOW",
+          "stability": 0.971,
+          "faces": 0.0,
+          "energy": "LOW",
+          "role": "DETAIL",
+          "quality_score": 97.08,
+          "highlight_score": 58.53,
+          "reasons": [
+            "sharp",
+            "stable",
+            "good_brightness",
+            "detail_shot"
+          ]
+        }
+      ],
+      "best_segments": [
+        {
+          "segment_index": 3,
+          "start": 4.0,
+          "end": 6.0,
+          "highlight_score": 58.97,
+          "quality_score": 93.91,
+          "role": "DETAIL",
+          "energy": "LOW",
+          "reasons": [
+            "sharp",
+            "stable",
+            "good_brightness",
+            "detail_shot"
+          ]
+        },
+        {
+          "segment_index": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "highlight_score": 58.95,
+          "quality_score": 95.27,
+          "role": "DETAIL",
+          "energy": "LOW",
+          "reasons": [
+            "sharp",
+            "stable",
+            "good_brightness",
+            "detail_shot"
+          ]
+        },
+        {
+          "segment_index": 2,
+          "start": 2.0,
+          "end": 4.0,
+          "highlight_score": 58.82,
+          "quality_score": 95.37,
+          "role": "DETAIL",
+          "energy": "LOW",
+          "reasons": [
+            "sharp",
+            "stable",
+            "good_brightness",
+            "detail_shot"
+          ]
+        },
+        {
+          "segment_index": 8,
+          "start": 14.0,
+          "end": 15.042,
+          "highlight_score": 58.53,
+          "quality_score": 97.08,
+          "role": "DETAIL",
+          "energy": "LOW",
+          "reasons": [
+            "sharp",
+            "stable",
+            "good_brightness",
+            "detail_shot"
+          ]
+        },
+        {
+          "segment_index": 7,
+          "start": 12.0,
+          "end": 14.0,
+          "highlight_score": 58.39,
+          "quality_score": 94.99,
+          "role": "DETAIL",
+          "energy": "LOW",
+          "reasons": [
+            "sharp",
+            "stable",
+            "good_brightness",
+            "detail_shot"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "video2.mp4",
+      "type": "video",
+      "duration": 15.042,
+      "fps": 24.0,
+      "width": 1280,
+      "height": 720,
+      "scene_changes": [],
+      "scene_change_count": 0,
+      "segment_count": 8,
+      "segments": [
+        {
+          "segment_index": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "duration": 2.0,
+          "brightness": 0.447,
+          "sharpness": 1.0,
+          "sharpness_raw": 2266.25,
+          "motion_score": 0.041,
+          "max_motion": 0.19,
+          "motion_class": "LOW",
+          "stability": 0.918,
+          "faces": 0.0,
+          "energy": "LOW",
+          "role": "DETAIL",
+          "quality_score": 95.56,
+          "highlight_score": 58.4,
+          "reasons": [
+            "sharp",
+            "stable",
+            "good_brightness",
+            "detail_shot"
+          ]
+        },
+        {
+          "segment_index": 2,
+          "start": 2.0,
+          "end": 4.0,
+          "duration": 2.0,
+          "brightness": 0.424,
+          "sharpness": 0.965,
+          "sharpness_raw": 1157.08,
+          "motion_score": 0.064,
+          "max_motion": 0.12,
+          "motion_class": "LOW",
+          "stability": 0.872,
+          "faces": 0.0,
+          "energy": "LOW",
+          "role": "DETAIL",
+          "quality_score": 91.78,
+          "highlight_score": 56.84,
+          "reasons": [
+            "sharp",
+            "stable",
+            "good_brightness",
+            "detail_shot"
+          ]
+        },
+        {
+          "segment_index": 3,
+          "start": 4.0,
+          "end": 6.0,
+          "duration": 2.0,
+          "brightness": 0.453,
+          "sharpness": 0.984,
+          "sharpness_raw": 1332.36,
+          "motion_score": 0.083,
+          "max_motion": 0.236,
+          "motion_class": "MEDIUM",
+          "stability": 0.834,
+          "faces": 0.0,
+          "energy": "LOW",
+          "role": "DETAIL",
+          "quality_score": 93.02,
+          "highlight_score": 58.2,
+          "reasons": [
+            "sharp",
+            "stable",
+            "good_brightness",
+            "detail_shot"
+          ]
+        },
+        {
+          "segment_index": 4,
+          "start": 6.0,
+          "end": 8.0,
+          "duration": 2.0,
+          "brightness": 0.479,
+          "sharpness": 0.891,
+          "sharpness_raw": 673.1,
+          "motion_score": 0.101,
+          "max_motion": 0.191,
+          "motion_class": "MEDIUM",
+          "stability": 0.798,
+          "faces": 0.0,
+          "energy": "LOW",
+          "role": "DETAIL",
+          "quality_score": 89.06,
+          "highlight_score": 56.63,
+          "reasons": [
+            "sharp",
+            "stable",
+            "good_brightness",
+            "detail_shot"
+          ]
+        },
+        {
+          "segment_index": 5,
+          "start": 8.0,
+          "end": 10.0,
+          "duration": 2.0,
+          "brightness": 0.457,
+          "sharpness": 0.991,
+          "sharpness_raw": 1409.19,
+          "motion_score": 0.118,
+          "max_motion": 0.278,
+          "motion_class": "MEDIUM",
+          "stability": 0.763,
+          "faces": 0.0,
+          "energy": "LOW",
+          "role": "DETAIL",
+          "quality_score": 91.79,
+          "highlight_score": 58.51,
+          "reasons": [
+            "sharp",
+            "stable",
+            "good_brightness",
+            "detail_shot"
+          ]
+        },
+        {
+          "segment_index": 6,
+          "start": 10.0,
+          "end": 12.0,
+          "duration": 2.0,
+          "brightness": 0.448,
+          "sharpness": 0.983,
+          "sharpness_raw": 1321.46,
+          "motion_score": 0.068,
+          "max_motion": 0.202,
+          "motion_class": "LOW",
+          "stability": 0.864,
+          "faces": 0.0,
+          "energy": "LOW",
+          "role": "DETAIL",
+          "quality_score": 93.49,
+          "highlight_score": 58.01,
+          "reasons": [
+            "sharp",
+            "stable",
+            "good_brightness",
+            "detail_shot"
+          ]
+        },
+        {
+          "segment_index": 7,
+          "start": 12.0,
+          "end": 14.0,
+          "duration": 2.0,
+          "brightness": 0.446,
+          "sharpness": 1.0,
+          "sharpness_raw": 2141.72,
+          "motion_score": 0.055,
+          "max_motion": 0.229,
+          "motion_class": "LOW",
+          "stability": 0.889,
+          "faces": 0.0,
+          "energy": "LOW",
+          "role": "DETAIL",
+          "quality_score": 94.79,
+          "highlight_score": 58.37,
+          "reasons": [
+            "sharp",
+            "stable",
+            "good_brightness",
+            "detail_shot"
+          ]
+        },
+        {
+          "segment_index": 8,
+          "start": 14.0,
+          "end": 15.042,
+          "duration": 1.042,
+          "brightness": 0.442,
+          "sharpness": 1.0,
+          "sharpness_raw": 2336.64,
+          "motion_score": 0.057,
+          "max_motion": 0.083,
+          "motion_class": "LOW",
+          "stability": 0.886,
+          "faces": 0.0,
+          "energy": "LOW",
+          "role": "DETAIL",
+          "quality_score": 94.57,
+          "highlight_score": 58.27,
+          "reasons": [
+            "sharp",
+            "stable",
+            "good_brightness",
+            "detail_shot"
+          ]
+        }
+      ],
+      "best_segments": [
+        {
+          "segment_index": 5,
+          "start": 8.0,
+          "end": 10.0,
+          "highlight_score": 58.51,
+          "quality_score": 91.79,
+          "role": "DETAIL",
+          "energy": "LOW",
+          "reasons": [
+            "sharp",
+            "stable",
+            "good_brightness",
+            "detail_shot"
+          ]
+        },
+        {
+          "segment_index": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "highlight_score": 58.4,
+          "quality_score": 95.56,
+          "role": "DETAIL",
+          "energy": "LOW",
+          "reasons": [
+            "sharp",
+            "stable",
+            "good_brightness",
+            "detail_shot"
+          ]
+        },
+        {
+          "segment_index": 7,
+          "start": 12.0,
+          "end": 14.0,
+          "highlight_score": 58.37,
+          "quality_score": 94.79,
+          "role": "DETAIL",
+          "energy": "LOW",
+          "reasons": [
+            "sharp",
+            "stable",
+            "good_brightness",
+            "detail_shot"
+          ]
+        },
+        {
+          "segment_index": 8,
+          "start": 14.0,
+          "end": 15.042,
+          "highlight_score": 58.27,
+          "quality_score": 94.57,
+          "role": "DETAIL",
+          "energy": "LOW",
+          "reasons": [
+            "sharp",
+            "stable",
+            "good_brightness",
+            "detail_shot"
+          ]
+        },
+        {
+          "segment_index": 3,
+          "start": 4.0,
+          "end": 6.0,
+          "highlight_score": 58.2,
+          "quality_score": 93.02,
+          "role": "DETAIL",
+          "energy": "LOW",
+          "reasons": [
+            "sharp",
+            "stable",
+            "good_brightness",
+            "detail_shot"
+          ]
+        }
+      ]
+    }
+  ]
+}
