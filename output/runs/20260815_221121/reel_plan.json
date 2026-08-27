@@ -1,0 +1,95 @@
+{
+  "version": "1.0",
+  "project": {
+    "name": "AI Reel Generator",
+    "fps": 30
+  },
+  "music": {
+    "analysis_file": "C:\\MyProjects\\AI-Reel-Generator\\output\\music_analysis.json",
+    "duration": 60.509,
+    "beats_available": 103
+  },
+  "summary": {
+    "media_available": 4,
+    "media_planned": 4,
+    "total_duration": 19.516
+  },
+  "sequence": [
+    {
+      "sequence": 1,
+      "filename": "video2.mp4",
+      "type": "video",
+      "source_path": null,
+      "start_time": 0.07,
+      "end_time": 5.07,
+      "duration": 5.0,
+      "selection_score": 0.7486,
+      "energy_level": "MEDIUM",
+      "beat_strength": 1.0,
+      "is_highlight": false,
+      "motion": "none",
+      "transition": {
+        "type": "none",
+        "duration": 0.0
+      },
+      "effect": "none"
+    },
+    {
+      "sequence": 2,
+      "filename": "video4.mp4",
+      "type": "video",
+      "source_path": null,
+      "start_time": 5.178,
+      "end_time": 10.178,
+      "duration": 5.0,
+      "selection_score": 0.6984,
+      "energy_level": "MEDIUM",
+      "beat_strength": 1.0,
+      "is_highlight": false,
+      "motion": "none",
+      "transition": {
+        "type": "dissolve",
+        "duration": 0.0
+      },
+      "effect": "none"
+    },
+    {
+      "sequence": 3,
+      "filename": "video3.mp4",
+      "type": "video",
+      "source_path": null,
+      "start_time": 10.449,
+      "end_time": 15.449,
+      "duration": 5.0,
+      "selection_score": 0.6525,
+      "energy_level": "MEDIUM",
+      "beat_strength": 1.0,
+      "is_highlight": false,
+      "motion": "none",
+      "transition": {
+        "type": "fade",
+        "duration": 0.0
+      },
+      "effect": "none"
+    },
+    {
+      "sequence": 4,
+      "filename": "video1.mp4",
+      "type": "video",
+      "source_path": null,
+      "start_time": 15.449,
+      "end_time": 19.516,
+      "duration": 4.067,
+      "selection_score": 0.598,
+      "energy_level": "LOW",
+      "beat_strength": 0.337,
+      "is_highlight": false,
+      "motion": "none",
+      "transition": {
+        "type": "hard_cut",
+        "duration": 0.0
+      },
+      "effect": "none"
+    }
+  ]
+}

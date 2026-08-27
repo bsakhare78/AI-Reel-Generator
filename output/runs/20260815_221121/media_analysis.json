@@ -1,0 +1,78 @@
+{
+  "summary": {
+    "images_analyzed": 0,
+    "videos_analyzed": 4,
+    "total_media": 4,
+    "opencv_available": true
+  },
+  "media": [
+    {
+      "file": "video2.mp4",
+      "filename": "video2.mp4",
+      "type": "video",
+      "width": 1080,
+      "height": 1920,
+      "aspect_ratio": 0.5625,
+      "brightness": 0.466,
+      "contrast": 0.983,
+      "sharpness": 0.515,
+      "motion_score": 0.348,
+      "duration": 6.2,
+      "fps": 30.0,
+      "file_size": 16047074,
+      "quality_score": 81.95,
+      "quality_score_normalized": 0.82
+    },
+    {
+      "file": "video4.mp4",
+      "filename": "video4.mp4",
+      "type": "video",
+      "width": 1080,
+      "height": 1920,
+      "aspect_ratio": 0.5625,
+      "brightness": 0.54,
+      "contrast": 1.0,
+      "sharpness": 0.324,
+      "motion_score": 0.356,
+      "duration": 8.1,
+      "fps": 30.0,
+      "file_size": 21294646,
+      "quality_score": 80.0,
+      "quality_score_normalized": 0.8
+    },
+    {
+      "file": "video3.mp4",
+      "filename": "video3.mp4",
+      "type": "video",
+      "width": 1080,
+      "height": 1920,
+      "aspect_ratio": 0.5625,
+      "brightness": 0.563,
+      "contrast": 1.0,
+      "sharpness": 0.202,
+      "motion_score": 0.3,
+      "duration": 8.2,
+      "fps": 30.0,
+      "file_size": 21820955,
+      "quality_score": 77.13,
+      "quality_score_normalized": 0.771
+    },
+    {
+      "file": "video1.mp4",
+      "filename": "video1.mp4",
+      "type": "video",
+      "width": 1920,
+      "height": 1080,
+      "aspect_ratio": 1.7777777777777777,
+      "brightness": 0.174,
+      "contrast": 1.0,
+      "sharpness": 0.464,
+      "motion_score": 0.06,
+      "duration": 4.066667,
+      "fps": 30.0,
+      "file_size": 10229481,
+      "quality_score": 65.18,
+      "quality_score_normalized": 0.652
+    }
+  ]
+}

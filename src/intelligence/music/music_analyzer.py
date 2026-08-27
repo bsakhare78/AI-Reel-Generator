@@ -9,9 +9,9 @@ import librosa
 import numpy as np
 
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
-INPUT_DIR = PROJECT_ROOT / "input"
-OUTPUT_DIR = PROJECT_ROOT / "output"
+from src.shared.utils.paths import INPUT_DIR, OUTPUT_DIR
+
+
 OUTPUT_FILE = OUTPUT_DIR / "music_analysis.json"
 
 AUDIO_EXTENSIONS = {".mp3", ".wav", ".m4a", ".flac"}
@@ -625,11 +625,25 @@ def calculate_recommended_cut_points(
 	return [unique[key] for key in sorted(unique)]
 
 
-def save_analysis(analysis: dict[str, object]) -> Path:
-	OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
-	with OUTPUT_FILE.open("w", encoding="utf-8") as file:
+def save_analysis(analysis: dict[str, object], run_dir: Path | None = None) -> Path:
+	"""Save music analysis to JSON file.
+
+	Args:
+		analysis: The analysis dictionary
+		run_dir: Optional run directory. If None, uses default OUTPUT_FILE path.
+
+	Returns:
+		Path: The path where the analysis was saved
+	"""
+	if run_dir is not None:
+		output_file = run_dir / "music_analysis.json"
+	else:
+		output_file = OUTPUT_FILE
+
+	output_file.parent.mkdir(parents=True, exist_ok=True)
+	with output_file.open("w", encoding="utf-8") as file:
 		json.dump(analysis, file, indent=2)
-	return OUTPUT_FILE
+	return output_file
 
 
 def print_summary(analysis: dict[str, object], output_path: Path) -> None:
@@ -725,6 +739,132 @@ def _validate_analysis(analysis: dict[str, object]) -> None:
 		raise ValueError("Validation failed: cut points are not sorted.")
 	if len(cut_times) != len(set(cut_times)):
 		raise ValueError("Validation failed: duplicate cut points found.")
+
+
+def analyze_music(run_dir: Path | None = None) -> dict[str, object]:
+    """
+    Run the complete deterministic music-analysis pipeline.
+
+    This function is the public application-facing API for the
+    existing music analysis implementation.
+
+    Args:
+        run_dir: Optional run directory for output files. If None, uses default OUTPUT_FILE.
+    """
+
+    music_path = find_music()
+
+    audio, sample_rate, duration, sample_count = load_audio(music_path)
+
+    onset_env, onset_norm = calculate_onset_strength(
+        audio,
+        sample_rate,
+    )
+
+    bpm = detect_tempo(
+        audio,
+        sample_rate,
+        onset_env,
+    )
+
+    beat_times, _beat_frames = detect_beats(
+        audio,
+        sample_rate,
+        duration,
+    )
+
+    beat_details = calculate_beat_strength(
+        beat_times,
+        onset_norm,
+        sample_rate,
+    )
+
+    estimated_downbeats, downbeat_confidence = estimate_downbeats(
+        beat_details,
+    )
+
+    estimated_bars = estimate_bars(
+        beat_times,
+    )
+
+    energy_timeline_raw = calculate_energy(
+        audio,
+        sample_rate,
+    )
+
+    energy_timeline = classify_energy(
+        energy_timeline_raw,
+    )
+
+    sections = detect_sections(
+        energy_timeline,
+        onset_norm,
+        sample_rate,
+        duration,
+    )
+
+    highlight_moments = detect_highlight_moments(
+        beat_details=beat_details,
+        energy_timeline=energy_timeline,
+        onset_norm=onset_norm,
+        sample_rate=sample_rate,
+    )
+
+    quiet_moments = detect_quiet_moments(
+        energy_timeline=energy_timeline,
+        onset_norm=onset_norm,
+        sample_rate=sample_rate,
+    )
+
+    beat_groups = create_beat_groups(
+        beat_details,
+        energy_timeline,
+    )
+
+    recommended_cut_points = calculate_recommended_cut_points(
+        beat_details=beat_details,
+        estimated_downbeats=estimated_downbeats,
+        beat_groups=beat_groups,
+        highlight_moments=highlight_moments,
+        energy_timeline=energy_timeline,
+    )
+
+    analysis: dict[str, object] = {
+        "audio": {
+            "filename": music_path.name,
+            "duration": round(duration, 3),
+            "sample_rate": int(sample_rate),
+            "samples": sample_count,
+        },
+        "tempo": {
+            "bpm": round(bpm, 2),
+        },
+        "beats": [
+            round(float(value), 3)
+            for value in beat_times.tolist()
+        ],
+        "beat_details": beat_details,
+        "estimated_downbeats": estimated_downbeats,
+        "downbeat_confidence": downbeat_confidence,
+        "estimated_bars": estimated_bars,
+        "energy_timeline": energy_timeline,
+        "sections": sections,
+        "highlight_moments": highlight_moments,
+        "quiet_moments": quiet_moments,
+        "beat_groups": beat_groups,
+        "recommended_cut_points": recommended_cut_points,
+    }
+
+    _validate_analysis(analysis)
+
+    output_path = save_analysis(analysis, run_dir=run_dir)
+
+    print_summary(
+        analysis,
+        output_path,
+    )
+
+    return analysis
 
 
 def main() -> None:

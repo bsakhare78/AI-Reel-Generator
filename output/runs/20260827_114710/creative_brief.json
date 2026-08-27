@@ -1,0 +1,53 @@
+{
+  "version": "1.1",
+  "project": {
+    "name": "AI Reel Generator",
+    "style": "cinematic",
+    "format": "9:16",
+    "fps": 30,
+    "duration": 59.112
+  },
+  "creative_direction": {
+    "style": "cinematic",
+    "mood": "cinematic",
+    "pace": "slow",
+    "energy": "low",
+    "storytelling": "dynamic",
+    "visual_style": "modern",
+    "transition_style": "smooth",
+    "motion_style": "subtle",
+    "effect_style": "minimal",
+    "music_sync": "medium",
+    "shot_preference": "storytelling"
+  },
+  "style_profile": {
+    "name": "cinematic",
+    "mood": "cinematic",
+    "pace": "slow",
+    "energy": "low",
+    "motion_style": "subtle",
+    "transition_style": "smooth",
+    "effect_style": "minimal",
+    "music_sync": "medium",
+    "shot_preference": "storytelling"
+  },
+  "story": {
+    "opening": "strong_visual_hook",
+    "middle": "build_visual_energy",
+    "ending": "strong_visual_finish"
+  },
+  "music": {
+    "analysis_file": "C:\\MyProjects\\AI-Reel-Generator\\output\\music_analysis.json",
+    "beats_available": 0
+  },
+  "media": {
+    "selection_file": "C:\\MyProjects\\AI-Reel-Generator\\output\\selected_media.json",
+    "media_planned": 26,
+    "shot_preference": "storytelling"
+  },
+  "rendering": {
+    "plan_file": "C:\\MyProjects\\AI-Reel-Generator\\output\\reel_plan.json",
+    "format": "9:16",
+    "fps": 30
+  }
+}

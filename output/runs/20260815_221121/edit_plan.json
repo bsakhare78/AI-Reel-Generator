@@ -1,0 +1,71 @@
+{
+  "version": "1.1",
+  "style": "cinematic",
+  "creative_direction": {
+    "mood": "cinematic",
+    "pace": "slow",
+    "energy": "low",
+    "motion_style": "subtle",
+    "transition_style": "smooth",
+    "effect_style": "minimal",
+    "music_sync": "medium"
+  },
+  "summary": {
+    "total_items": 4,
+    "duration": 19.516,
+    "style": "cinematic",
+    "motion_style": "subtle",
+    "transition_style": "smooth",
+    "effect_style": "minimal"
+  },
+  "sequence": [
+    {
+      "index": 1,
+      "filename": "video2.mp4",
+      "media_type": "VIDEO",
+      "start": 0,
+      "end": 0,
+      "duration": 5.0,
+      "motion": "none",
+      "transition": "none",
+      "effect": "none",
+      "style": "cinematic"
+    },
+    {
+      "index": 2,
+      "filename": "video4.mp4",
+      "media_type": "VIDEO",
+      "start": 0,
+      "end": 0,
+      "duration": 5.0,
+      "motion": "none",
+      "transition": "dissolve",
+      "effect": "none",
+      "style": "cinematic"
+    },
+    {
+      "index": 3,
+      "filename": "video3.mp4",
+      "media_type": "VIDEO",
+      "start": 0,
+      "end": 0,
+      "duration": 5.0,
+      "motion": "none",
+      "transition": "fade",
+      "effect": "none",
+      "style": "cinematic"
+    },
+    {
+      "index": 4,
+      "filename": "video1.mp4",
+      "media_type": "VIDEO",
+      "start": 0,
+      "end": 0,
+      "duration": 4.067,
+      "motion": "none",
+      "transition": "hard_cut",
+      "effect": "none",
+      "style": "cinematic"
+    }
+  ]
+}

@@ -16,12 +16,12 @@ except Exception:
 	cv2 = None
 
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
-INPUT_DIR = PROJECT_ROOT / "input"
-OUTPUT_DIR = PROJECT_ROOT / "output"
+from src.shared.utils.paths import INPUT_DIR, OUTPUT_DIR
+from src.intelligence.media.video_analyzer import analyze_video_intelligence
+
 OUTPUT_FILE = OUTPUT_DIR / "media_analysis.json"
 
-IMAGE_EXTENSIONS = {".jpg", ".jpeg", ".png"}
+IMAGE_EXTENSIONS = {".jpg", ".jpeg", ".png", ".heic", ".heif"}
 VIDEO_EXTENSIONS = {".mp4", ".mov", ".webm"}
 
 
@@ -143,9 +143,9 @@ def _resolution_string(width: int | None, height: int | None) -> str | None:
 def _decode_first_image_gray(path: Path, width: int, height: int) -> np.ndarray:
 	if cv2 is not None:
 		image = cv2.imread(str(path), cv2.IMREAD_GRAYSCALE)
-		if image is None:
-			raise RuntimeError(f"OpenCV could not decode image: {path.name}")
-		return image
+		if image is not None:
+			return image
+		# cv2 could not decode (e.g. HEIC) – fall through to ffmpeg
 
 	command = [
 		"ffmpeg",
@@ -371,6 +371,7 @@ def get_image_metadata(path: Path) -> dict[str, object]:
 	metadata = {
 		"file": path.name,
 		"filename": path.name,
+		"path": str(path),
 		"type": "image",
 		"width": width,
 		"height": height,
@@ -426,6 +427,7 @@ def get_video_metadata(path: Path) -> dict[str, object]:
 	metadata = {
 		"file": path.name,
 		"filename": path.name,
+		"path": str(path),
 		"type": "video",
 		"width": width,
 		"height": height,
@@ -442,6 +444,18 @@ def get_video_metadata(path: Path) -> dict[str, object]:
 	quality_score, quality_score_normalized = _calculate_quality_score(metadata)
 	metadata["quality_score"] = quality_score
 	metadata["quality_score_normalized"] = quality_score_normalized
+
+	# ── Video intelligence (highlights, scene changes, etc.) ─────────────
+	vi = analyze_video_intelligence(
+		path,
+		duration=duration,
+		fps=fps if fps and fps > 0 else 30.0,
+		width=width,
+		height=height,
+	)
+	metadata["video_intelligence"] = vi
+	metadata["stability_score"] = round(vi.get("overall_stability", 0.5), 3)
+
 	return metadata
 
 
@@ -450,7 +464,7 @@ def calculate_quality_score(media: dict[str, object]) -> float:
 	return score
 
 
-def analyze_media() -> dict[str, list[dict[str, object]]]:
+def analyze_media(run_dir: Path | None = None) -> dict[str, list[dict[str, object]]]:
 	if not shutil.which("ffprobe"):
 		raise FileNotFoundError("ffprobe was not found on PATH. Please install FFmpeg tools and try again.")
 	if not shutil.which("ffmpeg"):
@@ -498,6 +512,20 @@ def analyze_media() -> dict[str, list[dict[str, object]]]:
 				"quality_score_normalized": 0.0,
 				"error": str(exc),
 			}
+			if media_type == "video":
+				metadata["stability_score"] = 0.5
+				metadata["video_intelligence"] = {
+					"sample_count": 0,
+					"motion_level": "unknown",
+					"overall_motion": 0.0,
+					"overall_quality": 0.0,
+					"overall_stability": 0.0,
+					"scene_change_count": 0,
+					"scene_change_times": [],
+					"highlight_count": 0,
+					"highlights": [],
+					"error": str(exc),
+				}
 		results.append(metadata)
 
 	results.sort(
@@ -517,11 +545,16 @@ def analyze_media() -> dict[str, list[dict[str, object]]]:
 	}
 
 
-def save_report(report: dict[str, list[dict[str, object]]]) -> Path:
-	OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
-	with OUTPUT_FILE.open("w", encoding="utf-8") as file:
+def save_report(report: dict[str, list[dict[str, object]]], run_dir: Path | None = None) -> Path:
+	if run_dir is not None:
+		output_file = run_dir / "media_analysis.json"
+	else:
+		output_file = OUTPUT_FILE
+
+	output_file.parent.mkdir(parents=True, exist_ok=True)
+	with output_file.open("w", encoding="utf-8") as file:
 		json.dump(report, file, indent=2)
-	return OUTPUT_FILE
+	return output_file
 
 
 def _print_report(report: dict[str, object]) -> None:
@@ -569,4 +602,3 @@ def main() -> None:
 
 if __name__ == "__main__":
 	main()
-

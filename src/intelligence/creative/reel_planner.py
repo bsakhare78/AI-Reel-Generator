@@ -3,12 +3,8 @@ from __future__ import annotations
 import json
 import math
 import sys
-from pathlib import Path
 
-
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
-INPUT_DIR = PROJECT_ROOT / "input"
-OUTPUT_DIR = PROJECT_ROOT / "output"
+from src.shared.utils.paths import INPUT_DIR, OUTPUT_DIR
 
 MUSIC_ANALYSIS_FILE = OUTPUT_DIR / "music_analysis.json"
 MEDIA_ANALYSIS_FILE = OUTPUT_DIR / "media_analysis.json"
@@ -929,46 +925,82 @@ def _merge_media(
 
     return merged
 
+def create_reel_plan() -> dict[str, object]:
+    """
+    Create the deterministic reel plan using the existing
+    music analysis, media analysis, selected media, and
+    video intelligence outputs.
 
-def main() -> None:
-    try:
-        music = load_music_analysis()
-        media_analysis = load_media_analysis()
-        selected_media = load_selected_media()
-        video_intelligence = load_video_intelligence()
-        media_pool = _merge_media(
-            selected_media,
-            media_analysis,
-            video_intelligence,
-        )
+    This function exposes the existing planner to the
+    application layer without changing the planning logic.
+    """
 
-        timeline = build_timeline(music, media_pool)
-        validate_timeline(timeline, duration=float(music["duration"]), media_pool=media_pool)
+    music = load_music_analysis()
+    media_analysis = load_media_analysis()
+    selected_media = load_selected_media()
+    video_intelligence = load_video_intelligence()
 
-        images_used = sum(1 for scene in timeline if str(scene["media_type"]).lower() == "image")
-        videos_used = sum(1 for scene in timeline if str(scene["media_type"]).lower() == "video")
+    media_pool = _merge_media(
+        selected_media,
+        media_analysis,
+        video_intelligence,
+    )
 
-        plan = {
-            "version": "1.0",
-            "music": {
-                "filename": str(music["audio"].get("filename", "music")),
-                "duration": round(float(music["duration"]), 3),
-                "bpm": round(float(music["bpm"]), 2),
-            },
-            "summary": {
-                "total_scenes": len(timeline),
-                "images_used": images_used,
-                "videos_used": videos_used,
-            },
-            "timeline": timeline,
-        }
+    timeline = build_timeline(
+        music,
+        media_pool,
+    )
 
-        save_plan(plan)
-        print_summary(plan)
+    validate_timeline(
+        timeline,
+        duration=float(music["duration"]),
+        media_pool=media_pool,
+    )
 
-    except Exception as exc:
-        print(f"Error: {exc}", file=sys.stderr)
-        raise SystemExit(1) from exc
+    images_used = sum(
+        1
+        for scene in timeline
+        if str(scene["media_type"]).lower() == "image"
+    )
+
+    videos_used = sum(
+        1
+        for scene in timeline
+        if str(scene["media_type"]).lower() == "video"
+    )
+
+    plan: dict[str, object] = {
+        "version": "1.0",
+        "music": {
+            "filename": str(
+                music["audio"].get(
+                    "filename",
+                    "music",
+                )
+            ),
+            "duration": round(
+                float(music["duration"]),
+                3,
+            ),
+            "bpm": round(
+                float(music["bpm"]),
+                2,
+            ),
+        },
+        "summary": {
+            "total_scenes": len(timeline),
+            "images_used": images_used,
+            "videos_used": videos_used,
+        },
+        "timeline": timeline,
+    }
+
+    save_plan(plan)
+    print_summary(plan)
+
+    return plan
+
+
 
 
 def load_video_intelligence() -> dict[str, dict[str, object]]:
@@ -1009,6 +1041,19 @@ def load_video_intelligence() -> dict[str, dict[str, object]]:
         index[filename.lower()] = item
 
     return index
+
+
+
+def main() -> None:
+    try:
+        create_reel_plan()
+
+    except Exception as exc:
+        print(
+            f"Error: {exc}",
+            file=sys.stderr,
+        )
+        raise SystemExit(1) from exc
 
 
 if __name__ == "__main__":
